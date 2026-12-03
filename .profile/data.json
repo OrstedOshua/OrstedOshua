@@ -1,5 +1,5 @@
 {
- "key": "e29603e3",
+ "key": "18efa5cd",
  "stars": 0,
  "contributions": 30,
  "repos": 10,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "JavaScript",
-   158626
+   160417
   ],
   [
    "CSS",
@@ -116,9 +116,13 @@
    {
     "c": 0,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
