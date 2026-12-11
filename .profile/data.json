@@ -1,5 +1,5 @@
 {
- "key": "dca92857",
+ "key": "8e863618",
  "stars": 1,
  "contributions": 31,
  "repos": 10,
@@ -121,9 +121,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
