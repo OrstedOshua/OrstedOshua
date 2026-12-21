@@ -1,5 +1,5 @@
 {
- "key": "1d20189d",
+ "key": "dcccd55c",
  "stars": 1,
  "contributions": 37,
  "repos": 11,
@@ -101,9 +101,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -112,7 +116,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 3
  },
  "pins": [],
